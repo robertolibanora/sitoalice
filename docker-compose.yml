@@ -1,0 +1,19 @@
+services:
+  sito:
+    build: .
+    image: sitoalice
+    ports:
+      - "8000:8000"
+    # facoltativo: copia backend/.env.example in backend/.env e compila i valori (token admin, email...)
+    env_file:
+      - path: backend/.env
+        required: false
+    environment:
+      APP_ENV: production
+      DATABASE_URL: sqlite:////data/shop.db
+    volumes:
+      - dati:/data
+    restart: unless-stopped
+
+volumes:
+  dati:

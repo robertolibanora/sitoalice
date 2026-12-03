@@ -1,0 +1,76 @@
+{
+  "_nota": "Catalogo DI ESEMPIO: sostituire nomi, prezzi e disponibilità con quelli reali. I prezzi sono in centesimi di euro, IVA inclusa (2490 = 24,90 €).",
+  "categories": [
+    { "id": "materiali", "name": "Materiali per trasloco" },
+    { "id": "usato", "name": "Usato recuperato" },
+    { "id": "buoni", "name": "Buoni servizio" }
+  ],
+  "products": [
+    {
+      "id": "kit-scatoloni-10",
+      "sku": "MAT-001",
+      "name": "Kit 10 scatoloni rinforzati",
+      "category": "materiali",
+      "price": 2490,
+      "description": "Scatoloni doppia onda 60×40×40 cm, ideali per traslochi e sgomberi.",
+      "image": "",
+      "stock": 50,
+      "shippable": true
+    },
+    {
+      "id": "big-bag-1m3",
+      "sku": "MAT-002",
+      "name": "Sacco big bag 1 m³",
+      "category": "materiali",
+      "price": 1290,
+      "description": "Sacco in polipropilene con maniglie, regge fino a 1.000 kg di materiale.",
+      "image": "",
+      "stock": 80,
+      "shippable": true
+    },
+    {
+      "id": "kit-imballo",
+      "sku": "MAT-003",
+      "name": "Kit imballo: nastro, pellicola e pennarello",
+      "category": "materiali",
+      "price": 690,
+      "description": "Tutto il necessario per chiudere ed etichettare gli scatoloni.",
+      "image": "",
+      "stock": 120,
+      "shippable": true
+    },
+    {
+      "id": "tavolo-legno-recupero",
+      "sku": "USA-001",
+      "name": "Tavolo in legno massello",
+      "category": "usato",
+      "price": 8500,
+      "description": "Pezzo unico recuperato da uno sgombero, restaurato. 160×90 cm.",
+      "image": "/images/appartamento.webp",
+      "stock": 1,
+      "shippable": true
+    },
+    {
+      "id": "set-sedie-vintage",
+      "sku": "USA-002",
+      "name": "Set 4 sedie vintage",
+      "category": "usato",
+      "price": 6000,
+      "description": "Sedie anni '70 in legno e paglia, in buono stato.",
+      "image": "/images/cantina.webp",
+      "stock": 1,
+      "shippable": true
+    },
+    {
+      "id": "buono-sgombero-cantina",
+      "sku": "BUO-001",
+      "name": "Buono sgombero cantina (fino a 10 m²)",
+      "category": "buoni",
+      "price": 19000,
+      "description": "Buono regalo o prepagato: sgombero e smaltimento di una cantina fino a 10 m². Ricevuto via email.",
+      "image": "/images/garage.webp",
+      "stock": 999,
+      "shippable": false
+    }
+  ]
+}

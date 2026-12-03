@@ -1,0 +1,17 @@
+# dipendenze e build
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# segreti e dati locali (ordini e contatti dei clienti)
+.env
+backend/data/
+
+# varie
+generated_images/
+.claude/
+.DS_Store

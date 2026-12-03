@@ -1,0 +1,13 @@
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+frontend/dist
+frontend/tsconfig.tsbuildinfo
+backend/.env
+backend/data
+backend/tests
+generated_images
+.git
+.claude
+.DS_Store

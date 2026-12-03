@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Negozio — Delta Solar Glass</title>
+  <meta name="description" content="Materiali per trasloco, usato recuperato e buoni servizio di Delta Solar Glass.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/pages/shop.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-solid">
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Delta Solar Glass, vai alla home">
+        <span class="logo-mark" aria-hidden="true">Δ</span>
+        <span class="logo-text">deltasolarglass</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav">
+        <a href="index.html#servizi">Servizi</a>
+        <a href="negozio.html" aria-current="page">Negozio</a>
+        <a href="index.html#perche-noi">Perché noi</a>
+        <a href="index.html#contatti" class="btn btn-red btn-small magnetic">Preventivo gratuito</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shop-page">
+    <section class="shop-hero">
+      <div class="container">
+        <p class="eyebrow reveal"><span class="dot"></span>Negozio</p>
+        <h1 class="reveal">Tutto per liberare <span class="hl">spazio</span>.</h1>
+        <p class="lead reveal">Materiali per traslochi e sgomberi, pezzi unici recuperati e buoni servizio da regalare o usare quando vuoi.</p>
+        <p class="shop-demo-note reveal" role="note">Catalogo di esempio: prodotti e prezzi sono provvisori.</p>
+      </div>
+    </section>
+
+    <section class="section shop-section">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div id="shop-filters" class="chips" role="group" aria-label="Filtra per categoria"></div>
+          <div class="shop-controls">
+            <label class="visually-hidden" for="shop-search">Cerca prodotti</label>
+            <input id="shop-search" type="search" placeholder="Cerca prodotti..." autocomplete="off">
+            <label class="visually-hidden" for="shop-sort">Ordina per</label>
+            <select id="shop-sort">
+              <option value="default">In evidenza</option>
+              <option value="price-asc">Prezzo crescente</option>
+              <option value="price-desc">Prezzo decrescente</option>
+              <option value="name">Nome A–Z</option>
+            </select>
+          </div>
+        </div>
+        <p id="shop-count" class="shop-count" aria-live="polite"></p>
+        <div id="product-grid" class="product-grid">
+          <p class="shop-empty">Caricamento prodotti...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-word" aria-hidden="true">deltasolarglass</p>
+      <div class="footer-inner">
+        <p>Sgomberi professionali · P.IVA 00000000000</p>
+        <p>&copy; <span id="year"></span> Delta Solar Glass. Tutti i diritti riservati.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/shop/config.js"></script>
+  <script src="assets/js/shop/store.js"></script>
+  <script src="assets/js/shop/cart-ui.js"></script>
+  <script src="assets/js/shop/catalog.js"></script>
+</body>
+</html>
